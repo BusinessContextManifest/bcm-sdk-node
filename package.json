@@ -1,0 +1,13 @@
+{
+  "name": "bcm-spec",
+  "version": "1.0.0",
+  "description": "Query the BCM Registry — look up how AI agents should transact with any company",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["bcm", "ai-agents", "b2b", "procurement", "business-context-manifest"],
+  "license": "Apache-2.0"
+}
