@@ -41,6 +41,7 @@ export interface BCMResponse {
 
 export interface LookupOptions {
   registryUrl?: string;
+  skipWellKnown?: boolean;
 }
 
 export function lookup(domain: string, transactionType: string, options?: LookupOptions): Promise<BCMResponse>;
